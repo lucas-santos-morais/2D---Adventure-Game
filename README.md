@@ -87,6 +87,25 @@ Opção 1 - Download da Release
 Baixe a versão mais recente do jogo na seção Releases:
 [https://github.com/lucas-santos-morais/2D---Adventure-Game/releases](https://github.com/lucas-santos-morais/2D---Adventure-Game/releases)
 
+## 📚 Referências e Créditos
+
+### 🎓 Conteúdo Acadêmico
+
+- Disciplina **Game Development** da **UniFECAF**.
+- Materiais, exercícios e exemplos disponibilizados durante as aulas.
+
+### 🎨 Assets Utilizados
+
+| Recurso | Fonte |
+|----------|--------|
+| Space Game GUI Kit | https://assetstore.unity.com/packages/2d/gui/icons/space-game-gui-kit-298577 |
+| Monsters & Creatures Fantasy 2 | https://assetstore.unity.com/packages/2d/characters/monsters-creatures-fantasy-2-379160 |
+| 8Bit Music 06/2022 | https://assetstore.unity.com/packages/audio/music/8bit-music-062022-225623 |
+
+### 🙏 Agradecimentos
+
+Agradecimentos à UniFECAF pelos conteúdos acadêmicos e aos desenvolvedores que disponibilizaram gratuitamente os assets utilizados neste projeto.
+
 ### Licença 
 
 Este projeto está licenciado sob a Licença MIT — veja o arquivo [LICENSE](LICENSE) para detalhes.
